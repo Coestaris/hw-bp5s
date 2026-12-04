@@ -1,7 +1,5 @@
 # BP5S - five-cell battery protector
 
-> **AI use.** The authors use AI for additional validation, component research, testbench setup and simulation, intermediate design reviews, release setup, and assistance with KiCad and 3D model edits. The authors developed the original designs and schematics manually, and other people reviewed them. The authors make the technical and visual decisions and take responsibility for them.
-
 Project has been manufactured and tested at real hardware.
 BP5S provides a dedicated protection board for a five-series-cell battery pack, but not a charging or any kind of switching cictuit.
 
