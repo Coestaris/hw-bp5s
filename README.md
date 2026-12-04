@@ -3,6 +3,8 @@
 Project has been manufactured and tested at real hardware.
 BP5S provides a dedicated protection board for a five-series-cell battery pack, but not a charging or any kind of switching cictuit.
 
+BP5S monitoring and pack protection on a compact board, with a thermistor input and a high-current pack connection. The BQ7791500PWR monitors the cell stack and controls two CSD18534Q5A power MOSFETs. Input filtering, transient protection, and the temperature-sense network support the protection stage; the pack connection uses an XT60 connector.
+
 ## Nominal characteristics
 
 | Characteristic | Rev1 design value |
@@ -15,18 +17,6 @@ BP5S provides a dedicated protection board for a five-series-cell battery pack, 
 | Temperature sensing | External 10 kΩ NTC on TH1. With a 103AT thermistor, nominal low/high trips are 0 °C / 45 °C for charge and −10 °C / 65 °C for discharge |
 | Cell balancing | Passive balancing during charge, with a 3.80 V per-cell start threshold and a 50 mA limit for the controller’s internal balancing path |
 | Connections | BATT− and BATT+ pads, four intermediate cell taps on J3, and an XT60 pack connector on J6 |
-
-## Goals and architecture
-
-Keep cell monitoring and pack protection on a compact board, with a thermistor input and a high-current pack connection. The BQ7791500PWR monitors the cell stack and controls two CSD18534Q5A power MOSFETs. Input filtering, transient protection, and the temperature-sense network support the protection stage; the pack connection uses an XT60 connector.
-
-```mermaid
-flowchart LR
-  Cells[5S cell stack] --> Monitor[BQ77915 protection controller]
-  Temperature[Thermistor] --> Monitor
-  Monitor --> Switches[Power MOSFET pair]
-  Cells --> Switches --> Pack[Pack connector]
-```
 
 ## rev1
 
